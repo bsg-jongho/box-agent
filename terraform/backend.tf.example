@@ -1,0 +1,28 @@
+# Terraform Cloud Backend Configuration
+# Copy this file to backend.tf and update with your values
+#
+# Required for production deployments per Constitution Principle I:
+# "State MUST be managed remotely with appropriate locking mechanisms"
+#
+# For PoC/local development, you can skip this file and use local state.
+
+terraform {
+  cloud {
+    organization = "bmp-cloud"
+
+    workspaces {
+      name = "box-agent"
+    }
+  }
+}
+
+# Prerequisites:
+# 1. Login to Terraform Cloud:
+#    terraform login
+#
+# 2. Create workspace "box-agent" in bmp-cloud organization
+#    (or let Terraform create it automatically on first init)
+#
+# 3. Configure GCP credentials in Terraform Cloud:
+#    - Set GOOGLE_CREDENTIALS environment variable in workspace
+#    - Or use dynamic provider credentials with Workload Identity

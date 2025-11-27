@@ -1,0 +1,17 @@
+# AWS BOX Program Chatbot - Terraform Variables Example
+# Copy this file to terraform.tfvars and update with your values
+
+project_id    = "your-gcp-project-id"
+region        = "us-central1"
+location      = "global"
+data_store_id = "box-chatbot-datastore"
+engine_id     = "box-chatbot-engine"
+
+# Optional: Custom bucket name (defaults to {project_id}-box-chatbot)
+# bucket_name = "my-custom-bucket-name"
+
+# =============================================================================
+# [MANUAL STEP REQUIRED] Google Drive 연동
+# =============================================================================
+# terraform apply 완료 후, GCP Console에서 Data Store에 Google Drive를 연결하세요.
+# 자세한 방법은 outputs.tf 또는 quickstart.md를 참조하세요.
