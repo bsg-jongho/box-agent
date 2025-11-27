@@ -1,6 +1,6 @@
 # Feature Specification: AWS BOX Program Chatbot Infrastructure
 
-**Feature Branch**: `001-box-chatbot`
+**Feature Branch**: `001-box-agent`
 **Created**: 2025-11-27
 **Status**: Draft
 **Input**: User description: "GCP Vertex AI Agent Builder를 활용해 AWS BOX Program 챗봇 인프라 구축 (백엔드 + 프론트엔드 정적 호스팅)"

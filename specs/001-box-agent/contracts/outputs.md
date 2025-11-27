@@ -1,7 +1,7 @@
 # Terraform Outputs Contract: AWS BOX Program Chatbot Infrastructure
 
 **Date**: 2025-11-27
-**Branch**: `001-box-chatbot`
+**Branch**: `001-box-agent`
 
 ## Overview
 
@@ -14,9 +14,9 @@ IaC 프로젝트에서 "contracts"는 Terraform 모듈의 출력값(outputs)으�
 | Output Name | Type | Description | Example Value |
 |-------------|------|-------------|---------------|
 | `website_url` | string | 챗봇 웹페이지 접속 URL | `https://storage.googleapis.com/{bucket}/index.html` |
-| `data_store_id` | string | Discovery Engine Data Store ID | `box-chatbot-datastore` |
-| `engine_id` | string | Discovery Engine Search Engine ID | `box-chatbot-engine` |
-| `bucket_name` | string | Cloud Storage 버킷 이름 | `{project_id}-box-chatbot` |
+| `data_store_id` | string | Discovery Engine Data Store ID | `box-agent-datastore` |
+| `engine_id` | string | Discovery Engine Search Engine ID | `box-agent-engine` |
+| `bucket_name` | string | Cloud Storage 버킷 이름 | `{project_id}-box-agent` |
 | `console_widget_path` | string | GCP Console 위젯 설정 경로 | `projects/{project}/locations/{location}/collections/default_collection/engines/{engine_id}` |
 
 ## Module: discovery-engine
@@ -29,8 +29,8 @@ Discovery Engine 리소스를 관리하는 모듈의 출력값입니다.
 |----------|------|----------|---------|-------------|
 | `project_id` | string | Yes | - | GCP 프로젝트 ID |
 | `location` | string | No | `"global"` | Discovery Engine 위치 |
-| `data_store_id` | string | No | `"box-chatbot-datastore"` | Data Store 고유 ID |
-| `engine_id` | string | No | `"box-chatbot-engine"` | Search Engine 고유 ID |
+| `data_store_id` | string | No | `"box-agent-datastore"` | Data Store 고유 ID |
+| `engine_id` | string | No | `"box-agent-engine"` | Search Engine 고유 ID |
 | `display_name` | string | No | `"BOX Program Chatbot"` | 표시 이름 |
 
 ### Outputs
@@ -52,7 +52,7 @@ Cloud Storage 정적 웹사이트를 관리하는 모듈의 출력값입니다.
 | Variable | Type | Required | Default | Description |
 |----------|------|----------|---------|-------------|
 | `project_id` | string | Yes | - | GCP 프로젝트 ID |
-| `bucket_name` | string | No | `"{project_id}-box-chatbot"` | 버킷 이름 |
+| `bucket_name` | string | No | `"{project_id}-box-agent"` | 버킷 이름 |
 | `location` | string | No | `"US"` | 버킷 위치 |
 | `widget_config_id` | string | Yes | - | Discovery Engine 위젯 configid |
 
@@ -126,8 +126,8 @@ module "box_chatbot" {
   project_id    = "my-gcp-project"
   region        = "us-central1"
   location      = "global"
-  data_store_id = "box-chatbot-datastore"
-  engine_id     = "box-chatbot-engine"
+  data_store_id = "box-agent-datastore"
+  engine_id     = "box-agent-engine"
 }
 
 # 출력값 사용

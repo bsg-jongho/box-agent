@@ -12,13 +12,13 @@ variable "location" {
 variable "data_store_id" {
   type        = string
   description = "Discovery Engine Data Store ID"
-  default     = "box-chatbot-datastore"
+  default     = "box-agent-datastore"
 }
 
 variable "engine_id" {
   type        = string
   description = "Discovery Engine Search Engine ID"
-  default     = "box-chatbot-engine"
+  default     = "box-agent-engine"
 }
 
 variable "display_name" {

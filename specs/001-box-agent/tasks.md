@@ -1,6 +1,6 @@
 # Tasks: AWS BOX Program Chatbot Infrastructure
 
-**Input**: Design documents from `/specs/001-box-chatbot/`
+**Input**: Design documents from `/specs/001-box-agent/`
 **Prerequisites**: plan.md, spec.md, research.md, data-model.md, contracts/
 
 **Tests**: Not requested - test tasks are omitted.

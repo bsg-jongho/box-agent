@@ -28,7 +28,7 @@ variable "location" {
 variable "data_store_id" {
   type        = string
   description = "Discovery Engine Data Store ID"
-  default     = "box-chatbot-datastore"
+  default     = "box-agent-datastore"
 
   validation {
     condition     = can(regex("^[a-z][a-z0-9-]*[a-z0-9]$", var.data_store_id))
@@ -39,7 +39,7 @@ variable "data_store_id" {
 variable "engine_id" {
   type        = string
   description = "Discovery Engine Search Engine ID"
-  default     = "box-chatbot-engine"
+  default     = "box-agent-engine"
 
   validation {
     condition     = can(regex("^[a-z][a-z0-9-]*[a-z0-9]$", var.engine_id))
@@ -49,6 +49,6 @@ variable "engine_id" {
 
 variable "bucket_name" {
   type        = string
-  description = "Cloud Storage bucket name for static website (defaults to {project_id}-box-chatbot)"
+  description = "Cloud Storage bucket name for static website (defaults to {project_id}-box-agent)"
   default     = null
 }

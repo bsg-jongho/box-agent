@@ -4,7 +4,7 @@ provider "google" {
 }
 
 locals {
-  bucket_name = var.bucket_name != null ? var.bucket_name : "${var.project_id}-box-chatbot"
+  bucket_name = var.bucket_name != null ? var.bucket_name : "${var.project_id}-box-agent"
 }
 
 module "discovery_engine" {

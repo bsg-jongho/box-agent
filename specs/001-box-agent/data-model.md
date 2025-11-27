@@ -1,7 +1,7 @@
 # Data Model: AWS BOX Program Chatbot Infrastructure
 
 **Date**: 2025-11-27
-**Branch**: `001-box-chatbot`
+**Branch**: `001-box-agent`
 
 ## Overview
 
@@ -108,9 +108,9 @@
 | project_id | string | Yes | - | GCP 프로젝트 ID |
 | region | string | No | "us-central1" | GCP 리전 |
 | location | string | No | "global" | Discovery Engine 위치 |
-| data_store_id | string | No | "box-chatbot-datastore" | Data Store ID |
-| engine_id | string | No | "box-chatbot-engine" | Search Engine ID |
-| bucket_name | string | No | - | 버킷 이름 (기본: {project_id}-box-chatbot) |
+| data_store_id | string | No | "box-agent-datastore" | Data Store ID |
+| engine_id | string | No | "box-agent-engine" | Search Engine ID |
+| bucket_name | string | No | - | 버킷 이름 (기본: {project_id}-box-agent) |
 
 ### Output Variables
 

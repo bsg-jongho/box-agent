@@ -31,7 +31,7 @@ output "console_widget_path" {
 #
 # 설정 방법:
 # 1. GCP Console 접속: https://console.cloud.google.com/gen-app-builder/data-stores
-# 2. 생성된 Data Store 선택: box-chatbot-datastore
+# 2. 생성된 Data Store 선택: box-agent-datastore
 # 3. "Data sources" 탭 > "Add data source" > "Google Drive" 선택
 # 4. OAuth 동의 화면 설정 (최초 1회)
 # 5. 연동할 Google Drive 폴더/파일 선택

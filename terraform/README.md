@@ -59,8 +59,8 @@ terraform output website_url
 | project_id | GCP Project ID | `string` | - | yes |
 | region | GCP region | `string` | `"us-central1"` | no |
 | location | Discovery Engine location | `string` | `"global"` | no |
-| data_store_id | Data Store ID | `string` | `"box-chatbot-datastore"` | no |
-| engine_id | Search Engine ID | `string` | `"box-chatbot-engine"` | no |
+| data_store_id | Data Store ID | `string` | `"box-agent-datastore"` | no |
+| engine_id | Search Engine ID | `string` | `"box-agent-engine"` | no |
 | bucket_name | Storage bucket name | `string` | `null` (auto) | no |
 
 ## Outputs
@@ -78,7 +78,7 @@ terraform output website_url
 ### [MANUAL STEP REQUIRED] Google Drive 연동
 
 1. GCP Console > Agent Builder > Data Stores
-2. `box-chatbot-datastore` 선택
+2. `box-agent-datastore` 선택
 3. Data sources > Add data source > Google Drive
 4. OAuth 동의 화면 설정 및 폴더 연결
 

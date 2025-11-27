@@ -1,7 +1,7 @@
 # Implementation Plan: AWS BOX Program Chatbot Infrastructure
 
-**Branch**: `001-box-chatbot` | **Date**: 2025-11-27 | **Spec**: [spec.md](./spec.md)
-**Input**: Feature specification from `/specs/001-box-chatbot/spec.md`
+**Branch**: `001-box-agent` | **Date**: 2025-11-27 | **Spec**: [spec.md](./spec.md)
+**Input**: Feature specification from `/specs/001-box-agent/spec.md`
 
 ## Summary
 
@@ -41,7 +41,7 @@ Terraform으로 GCP에 AWS BOX Program 챗봇 인프라를 구축한다:
 ### Documentation (this feature)
 
 ```text
-specs/001-box-chatbot/
+specs/001-box-agent/
 ├── plan.md              # This file
 ├── research.md          # Phase 0 output
 ├── data-model.md        # Phase 1 output

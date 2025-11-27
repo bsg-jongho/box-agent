@@ -1,7 +1,7 @@
 # Research: AWS BOX Program Chatbot Infrastructure
 
 **Date**: 2025-11-27
-**Branch**: `001-box-chatbot`
+**Branch**: `001-box-agent`
 
 ## Executive Summary
 
@@ -17,7 +17,7 @@ GCP Discovery Engine과 Cloud Storage를 사용한 챗봇 인프라를 Terraform
 ```hcl
 resource "google_discovery_engine_data_store" "main" {
   location          = "global"
-  data_store_id     = "box-chatbot-datastore"
+  data_store_id     = "box-agent-datastore"
   display_name      = "BOX Program Data Store"
   industry_vertical = "GENERIC"
   content_config    = "NO_CONTENT"  # Google Drive 연동 시 빈 상태로 생성
@@ -41,7 +41,7 @@ resource "google_discovery_engine_data_store" "main" {
 **Key Configuration**:
 ```hcl
 resource "google_discovery_engine_search_engine" "main" {
-  engine_id     = "box-chatbot-engine"
+  engine_id     = "box-agent-engine"
   collection_id = "default_collection"
   location      = google_discovery_engine_data_store.main.location
   display_name  = "BOX Program Chatbot"
@@ -79,7 +79,7 @@ resource "google_discovery_engine_search_engine" "main" {
 **Key Configuration**:
 ```hcl
 resource "google_storage_bucket" "website" {
-  name          = "${var.project_id}-box-chatbot-website"
+  name          = "${var.project_id}-box-agent-website"
   location      = "US"  # 무료 티어 리전
   force_destroy = true
 
@@ -187,7 +187,7 @@ resource "google_storage_bucket_object" "index" {
 terraform {
   backend "gcs" {
     bucket = "terraform-state-bucket"
-    prefix = "box-chatbot"
+    prefix = "box-agent"
   }
 }
 ```

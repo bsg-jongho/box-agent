@@ -1,7 +1,7 @@
 # Quickstart Guide: AWS BOX Program Chatbot Infrastructure
 
 **Date**: 2025-11-27
-**Branch**: `001-box-chatbot`
+**Branch**: `001-box-agent`
 **Time to Complete**: ~10분
 
 ## Prerequisites
@@ -55,8 +55,8 @@ cat > terraform.tfvars << EOF
 project_id    = "${PROJECT_ID}"
 region        = "us-central1"
 location      = "global"
-data_store_id = "box-chatbot-datastore"
-engine_id     = "box-chatbot-engine"
+data_store_id = "box-agent-datastore"
+engine_id     = "box-agent-engine"
 EOF
 ```
 
@@ -85,11 +85,11 @@ terraform output
 
 예상 출력:
 ```
-bucket_name         = "your-project-id-box-chatbot"
-console_widget_path = "projects/your-project-id/locations/global/collections/default_collection/engines/box-chatbot-engine"
-data_store_id       = "box-chatbot-datastore"
-engine_id           = "box-chatbot-engine"
-website_url         = "https://storage.googleapis.com/your-project-id-box-chatbot/index.html"
+bucket_name         = "your-project-id-box-agent"
+console_widget_path = "projects/your-project-id/locations/global/collections/default_collection/engines/box-agent-engine"
+data_store_id       = "box-agent-datastore"
+engine_id           = "box-agent-engine"
+website_url         = "https://storage.googleapis.com/your-project-id-box-agent/index.html"
 ```
 
 ## 수동 설정 단계
@@ -100,7 +100,7 @@ Terraform으로 생성된 빈 Data Store에 Google Drive 데이터 소스를 연
 
 1. GCP Console 접속: [Agent Builder > Data Stores](https://console.cloud.google.com/gen-app-builder/data-stores)
 
-2. 생성된 Data Store 선택: `box-chatbot-datastore`
+2. 생성된 Data Store 선택: `box-agent-datastore`
 
 3. "Data sources" 탭 클릭
 
@@ -136,7 +136,7 @@ content-type: text/html
 ### Search App 확인
 
 1. GCP Console: [Agent Builder > Apps](https://console.cloud.google.com/gen-app-builder/apps)
-2. `box-chatbot-engine` 앱 확인
+2. `box-agent-engine` 앱 확인
 3. Settings에서 "GenAI features" 활성화 상태 확인
 
 ### 챗봇 기능 테스트
